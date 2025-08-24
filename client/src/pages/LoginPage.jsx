@@ -1,8 +1,8 @@
 import React, { useState } from 'react'
-import Card from '../components/Card'
-import Label from '../components/Label'
-import Input from '../components/input'
-import Button from '../components/Button'
+import Card from '../components/Card.jsx'
+import Label from '../components/Label.jsx'
+import Input from '../components/input.jsx'
+import Button from '../components/Button.jsx'
 import { useForm } from "react-hook-form";
 import { useNavigate } from 'react-router-dom'
 import { message } from 'antd'
