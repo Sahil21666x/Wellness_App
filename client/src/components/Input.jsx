@@ -11,4 +11,6 @@ const Input = React.forwardRef(({ className, placeholder, ...props }, ref) => {
   )
 })
 
+Input.displayName = "Input";
+
 export default Input
